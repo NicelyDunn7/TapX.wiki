@@ -7,6 +7,8 @@ The System Architecture Graph for this design represents the relationship betwee
 <br>
 ![System Architecture Graph](https://docs.google.com/uc?id=0B0Esb0H9ooziMEloR2RGbGZueVE)
 
+---
+
 ### <u>Database Model</u>
 This ERD (entity relationship diagram) represents the current model of the proposed database. Below that is a sample representation of the Item_List table. 
 
@@ -16,6 +18,8 @@ This ERD (entity relationship diagram) represents the current model of the propo
 **Sample of Item_List Table** <br>
 As can be seen in the table, new rows will represent new businesses while new columns will represent new items at the businesses. This design decision was made due to the reality that the majority of items will be added in the beginning, while new bars will be added often (at least to make the system scalable). The prices serve two purposes: storing the price of different items at different establishments and if that item is offered. If the price of the item is null then it is not offered, if it is non-null then it is offered and that is also the price at that given establishment. If a business wishes to add a new item to the database they should email the developers. At that point the team will add a new column to the Item_List table on the back end. Finally, the establishment can then specify that they offer the drink and the pricing for it through their administration page.
 <br>![Item_List Table](https://docs.google.com/uc?id=0B0Esb0H9ooziN19wSnItcWg4Znc)
+
+---
 
 ### <u> Flow Charts </u>
 **Customer-side Physical Flow Chart** <br>
@@ -27,6 +31,8 @@ As can be seen in the table, new rows will represent new businesses while new co
 **Business-side Software Flow Chart** <br>
 ![BSSFC](https://docs.google.com/uc?id=0B0Esb0H9oozicGlDYXV2cmt0dzA) <br>
 
+---
+
 ### <u> Required Hardware </u>
 Both the business and customer will require Firefox, Chrome or Safari browser.
 
@@ -34,6 +40,8 @@ Both the business and customer will require Firefox, Chrome or Safari browser.
 ![Customer Hardware](https://docs.google.com/uc?id=0B0Esb0H9oozicDVBcjJBYVlJTGc) <br>
 **Businesses:** Require a touchscreen tablet or point-of-sale system (or any high-resolution touchscreen system) with a modern operating system (Windows 2000+, MacOS X, iOS, Android, etc.) to utilize the software. <br>
 ![Business Hardware](https://docs.google.com/uc?id=0B0Esb0H9ooziMm9oTDl5ODlrbVE) <br>
+
+---
 
 ### <u>Possible Troubles:</u>
 
