@@ -1,4 +1,4 @@
-# Introduction
+# <p align="center"> Introduction </p>
 
 **Mission Statement:** “To expedite the bar and restaurant ordering experience by leveraging technology that enables establishments to focus on what matters most: their  customers.”
 
