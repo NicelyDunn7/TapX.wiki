@@ -6,4 +6,4 @@
 
 **Problem Resolution:** The implementation of a more streamlined system through the creation of a mobile website to augment the current ordering and tab system used by bars and restaurants.
 
-![TapX Logo] (https://goo.gl/photos/wyBvkBBW4ZHYGGCp9)
+![TapX Logo] (https://docs.google.com/uc?id=0B0Esb0H9oozialBlYnlKTzhUSHc)
