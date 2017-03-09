@@ -1,6 +1,6 @@
 **<h1 align="center"> Works Cited </h1>**
 <br>
-[Link To Our Original Project Documentation](https://docs.google.com/document/d/1e6ruTTXCynzNmLJ3Iha4pfViAml2l2SwcBQ7UJdpdRY/edit?usp=sharing)
+[Link To The Hackstreet Boys' Original Project Documentation](https://docs.google.com/document/d/1e6ruTTXCynzNmLJ3Iha4pfViAml2l2SwcBQ7UJdpdRY/edit?usp=sharing)
 <br>
 <br>[1] "What Are Advantages and Disadvantages of PHP? | Pixelstech.net." What Are Advantages and Disadvantages of PHP? | Pixelstech.net. N.p., n.d. Web. 28 Nov. 2016.
 http://www.pixelstech.net/topic/25-What-are-advantages-and-disadvantages-of-PHP
