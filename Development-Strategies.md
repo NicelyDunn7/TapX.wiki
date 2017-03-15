@@ -9,7 +9,7 @@ Another major design feature surrounds the structure of the Item_List table in t
 ---
 
 ### <u>Development Timeline</u>
-![Development Timeline] (https://docs.google.com/uc?id=0B0Esb0H9ooziVUN5enEtTXc1alk)
+<img alt="Development Timeline" src="https://docs.google.com/uc?id=0B0Esb0H9ooziVUN5enEtTXc1alk">
 
 ---
 
@@ -34,4 +34,4 @@ Michael is responsible for building and managing the database schema that will b
 ---
 
 ### <u>Testing Plan</u>
-![Testing Plan ] (https://docs.google.com/uc?id=0B0Esb0H9ooziR2dOV3BDNUVwWW8)
+<img alt="Testing Plan" src="https://docs.google.com/uc?id=0B0Esb0H9ooziR2dOV3BDNUVwWW8">
