@@ -2,7 +2,7 @@
 
 ### Daniel Dunn
 <img src="https://docs.google.com/uc?id=0B0Esb0H9ooziVl9ReVdzbDEyY2M" width="250">
-<br> **<u>Software Architect & System Administrator</u>** <br>
+**<br><u>Software Architect & System Administrator</u><br>**
 Daniel is a senior pursuing a Bachelor of Science in Computer Science, with a minor in business, as well as a Master of Science in Computer Science as part of the Computer Science Fast Track BS/MS Program. He performs research in cyber security at MU’s Center for High Assurance Computation. He will graduate with his bachelors in May 2017 and his masters in May of 2018. His primary role within the team will be working as a software architect to ensure a smooth and successful implementation of the TapX system by ensuring that all pieces of the software will communicate and function together properly, while also performing system administrator duties.<br>
 [View Daniel's LinkedIn Profile](linkedin.com/in/daniel-dunn-116b7a9b)
 
